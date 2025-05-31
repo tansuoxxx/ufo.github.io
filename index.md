@@ -1,3 +1,3 @@
 ---
-title: Welcome to my blog!
+Welcome to 探索XXX blog! 
 ---
